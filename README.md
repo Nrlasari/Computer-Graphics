@@ -21,11 +21,11 @@ TV tabung, termos, lampu petromaks, dan poster foto anggota.
 - Interaksi kentongan, petromaks, dan TV
 
 ## Pembagian Tugas
-1. [Nama kamu] ([NIM])
+1. Siti Dewi Nurlaela Sari (5520123109)
    - Objek dan bangunan, kamera, transformasi
    - Pencahayaan, interaksi, dan tampilan
    - Pengujian, publikasi, dan laporan
-2. [Nama rekan] ([NIM])
+2. [Ihsanul Akmal] (5520123)
    - Tekstur foto dan shading: perbaikan, pengujian, dan penjelasan
 
 ## Struktur Folder
