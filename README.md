@@ -1,12 +1,11 @@
 # Pos Ronda 3D
-
 Tugas 3 Komputer Grafik (IF38022)
 Teknik Informatika, Universitas Suryakancana
 
 Aplikasi web 3D interaktif berbasis Three.js bertema pos ronda.
 
-- Website: [tautan GitHub Pages]
-- Repositori: [tautan repositori]
+- Website: https://nrlasari.github.io/Computer-Graphics/
+- Repositori: https://github.com/Nrlasari/Computer-Graphics.git
 
 ## Tema Adegan
 Pos ronda tempat warga berjaga, berisi kentongan, meja catur, bangku,
@@ -25,7 +24,7 @@ TV tabung, termos, lampu petromaks, dan poster foto anggota.
    - Objek dan bangunan, kamera, transformasi
    - Pencahayaan, interaksi, dan tampilan
    - Pengujian, publikasi, dan laporan
-2. [Ihsanul Akmal] (5520123)
+2. [Ihsanul Akmal] (5520123100)
    - Tekstur foto dan shading: perbaikan, pengujian, dan penjelasan
 
 ## Struktur Folder
@@ -46,6 +45,3 @@ TV tabung, termos, lampu petromaks, dan poster foto anggota.
 - Seret mouse: memutar kamera
 - Roda mouse: zoom
 - Klik benda atau tombol di panel: memilih benda
-
-## Catatan
-Kode proyek ini dibuat dengan bantuan GitHub Copilot.
