@@ -1,0 +1,263 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, sans-serif;
+  color: #28221d;
+  background: #f3eee6;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 0;
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  overflow: hidden;
+  background: #f3eee6;
+  color: #28221d;
+  font: 16px Arial, sans-serif;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+}
+
+.app__header {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #4a3022;
+  color: #fff;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.app__subtitle {
+  margin: 0 0 2px;
+  color: #e2c9a9;
+  font-size: 13px;
+}
+
+.camera-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+button,
+select {
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid #b9aa9b;
+  border-radius: 4px;
+  background: #f7f3ed;
+  color: #28221d;
+  font: inherit;
+  font-size: 14px;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #92745c;
+  background: #e8ded2;
+}
+
+button.is-active {
+  border-color: #68462f;
+  background: #765238;
+  color: #fff;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid #765238;
+  outline-offset: 2px;
+}
+
+.app__header button {
+  border-color: #d7c8b9;
+  background: #fffaf4;
+  color: #38271d;
+}
+
+.app__header button:hover {
+  background: #e8ded2;
+}
+
+.scene-frame {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid #d2c8bc;
+  border-radius: 8px;
+  background: #b7c8cd;
+}
+
+#scene-container {
+  position: absolute;
+  inset: 0;
+}
+
+#scene-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.control-panel {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  gap: 10px;
+  overflow: auto;
+  padding: 10px;
+  border: 1px solid #ded5ca;
+  border-radius: 8px;
+  background: #f7f1e8;
+  font-size: 14px;
+}
+
+.control-panel section {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #ded8d0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.control-panel h2 {
+  margin: 0;
+  color: #4a3022;
+  font-size: 16px;
+  font-weight: 600;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #a4774d;
+}
+
+.control-panel p {
+  margin: 0;
+}
+
+.control-panel button,
+.control-panel select {
+  min-width: 0;
+  width: 100%;
+}
+
+.object-list,
+.transform-modes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.transform-modes {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.axis-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.control-panel label,
+.inline-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.control-panel input[type="range"] {
+  width: 100%;
+  margin: 3px 0 8px;
+  accent-color: #765238;
+}
+
+.control-panel input[type="color"] {
+  width: 100%;
+  height: 34px;
+  padding: 3px;
+  border: 1px solid #b9aa9b;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.control-panel input[type="checkbox"] {
+  margin: 0;
+  accent-color: #765238;
+}
+
+.control-panel .inline-control {
+  justify-content: flex-start;
+}
+
+.control-panel .scene-hint {
+  line-height: 1.4;
+}
+
+@media (max-width: 700px) {
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(120px, 45dvh) minmax(0, 1fr);
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .app__header {
+    flex-wrap: wrap;
+    padding: 10px 12px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .app__subtitle {
+    font-size: 13px;
+  }
+
+  .camera-controls {
+    justify-content: flex-start;
+  }
+
+  .control-panel {
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .control-panel section {
+    gap: 7px;
+    padding: 10px;
+  }
+}

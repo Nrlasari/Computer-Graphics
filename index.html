@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dunia 3D interaktif bertema pos ronda untuk tugas Komputer Grafik."
+    />
+    <title>Pos Ronda 3D</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div>
+          <p class="app__subtitle">Tugas 3 Komputer Grafik · Dikerjakan berdua</p>
+          <h1>Pos Ronda 3D</h1>
+        </div>
+        <nav class="camera-controls" aria-label="Kontrol kamera">
+          <button id="view-front" type="button">Tampak Depan</button>
+          <button id="view-top" type="button">Tampak Atas</button>
+          <button id="view-reset" type="button">Reset Kamera</button>
+        </nav>
+      </header>
+
+      <section class="scene-frame" aria-label="Pratinjau pos ronda 3D">
+        <div id="scene-container"></div>
+      </section>
+      <aside class="control-panel" aria-label="Panel kontrol">
+        <section>
+          <h2>Objek</h2>
+          <p>Terpilih: <strong id="selected-name">Belum ada</strong></p>
+          <p id="interaction-status" role="status" aria-live="polite"></p>
+          <div class="object-list">
+            <button type="button" data-object="Kentongan">Kentongan</button>
+            <button type="button" data-object="Meja dengan Papan Catur">Meja catur</button>
+            <button type="button" data-object="Bangku Panjang">Bangku</button>
+            <button type="button" data-object="TV Tabung">TV dan meja</button>
+            <button type="button" data-object="Termos">Termos</button>
+            <button type="button" data-object="Lampu Petromaks">Petromaks</button>
+            <button type="button" data-object="Poster Jadwal Ronda">Poster foto</button>
+            <button type="button" data-object="Poster Foto Rekan">Poster rekan</button>
+          </div>
+        </section>
+        <section>
+          <h2>Transformasi</h2>
+          <div class="transform-modes" aria-label="Mode transformasi">
+            <button type="button" data-mode="translate">Posisi</button>
+            <button type="button" data-mode="rotate">Rotasi</button>
+            <button type="button" data-mode="scale">Skala</button>
+          </div>
+          <div class="axis-controls">
+            <span>X</span><span>Y</span><span>Z</span>
+            <button type="button" data-axis="x" data-step="-1" aria-label="Kurangi X">−</button>
+            <button type="button" data-axis="y" data-step="-1" aria-label="Kurangi Y">−</button>
+            <button type="button" data-axis="z" data-step="-1" aria-label="Kurangi Z">−</button>
+            <button type="button" data-axis="x" data-step="1" aria-label="Tambah X">+</button>
+            <button type="button" data-axis="y" data-step="1" aria-label="Tambah Y">+</button>
+            <button type="button" data-axis="z" data-step="1" aria-label="Tambah Z">+</button>
+          </div>
+          <button type="button" id="reset-object">Reset objek</button>
+        </section>
+        <section>
+          <h2>Cahaya</h2>
+          <label for="light-intensity">Intensitas <output id="light-intensity-value">100%</output></label>
+          <input id="light-intensity" type="range" min="0" max="2" step="0.05" value="1" />
+          <label for="light-color">Warna cahaya</label>
+          <input id="light-color" type="color" value="#fff0d6" />
+          <button type="button" id="light-mode">Mode Malam</button>
+        </section>
+        <section>
+          <h2>Shading</h2>
+          <label for="shading-mode">Model material</label>
+          <select id="shading-mode">
+            <option value="flat">Flat</option>
+            <option value="lambert">Lambert</option>
+            <option value="phong">Phong</option>
+            <option value="standard" selected>Standard</option>
+          </select>
+          <label class="inline-control"><input id="wireframe" type="checkbox" /> Wireframe</label>
+        </section>
+        <p class="scene-hint">Pilih objek dari daftar/adegan. Putar kamera: seret · Zoom: roda mouse.</p>
+      </aside>
+    </main>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
