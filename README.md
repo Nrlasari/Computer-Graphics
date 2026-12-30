@@ -24,7 +24,7 @@ TV tabung, termos, lampu petromaks, dan poster foto anggota.
    - Objek dan bangunan, kamera, transformasi
    - Pencahayaan, interaksi, dan tampilan
    - Pengujian, publikasi, dan laporan
-2. [Ihsanul Akmal] (5520123100)
+2. M Ihsanul Akmal (5520123100)
    - Tekstur foto dan shading: perbaikan, pengujian, dan penjelasan
 
 ## Struktur Folder
