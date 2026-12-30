@@ -19,6 +19,13 @@ TV tabung, termos, lampu petromaks, dan poster foto anggota.
 - Tekstur foto anggota, lantai, dan dinding
 - Interaksi kentongan, petromaks, dan TV
 
+## Penjelasan Shading
+- Flat: tiap bidang diberi terang yang rata, sehingga sisi-sisinya terlihat tegas.
+- Lambert: pantulan cahaya menyebar, permukaan tampak doff tanpa kilap.
+- Phong: menambahkan titik kilap, cocok untuk permukaan mengilap.
+- Standard: material berbasis fisika, diatur lewat kekasaran (roughness) dan sifat logam (metalness).
+- Wireframe: hanya menampilkan garis rangka objek (mode tampilan, bukan jenis shading).
+
 ## Pembagian Tugas
 1. Siti Dewi Nurlaela Sari (5520123109)
    - Objek dan bangunan, kamera, transformasi
